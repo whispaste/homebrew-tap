@@ -10,8 +10,8 @@
 #      im Tap-Repo setzt pro Release Version und sha256 (packaging/buckets/):
 #      brew install --cask whispaste/tap/whispaste
 cask "whispaste" do
-  version "1.5.2"
-  sha256 "0faa32141f73478d6a610899d8dd193dd09b359f3b799b16d185cf1b0e1b549d"
+  version "1.5.5"
+  sha256 "54bf2716bda574a25164ad8a9669c77c33214244e1a3b87496fdd930e295c116"
 
   url "https://github.com/whispaste/whispaste/releases/download/v#{version}/WhisPaste-#{version}-macos-arm64.zip",
       verified: "github.com/whispaste/whispaste/"
